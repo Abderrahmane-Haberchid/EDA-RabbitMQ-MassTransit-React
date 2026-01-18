@@ -1,0 +1,61 @@
+  services:
+    postgres:
+        container_name: db-container
+        image: postgres:16-alpine
+        ports:
+          - "5433:5432"
+        expose:
+          - "5433"
+        volumes:
+          - pgd:/var/lib/postgresql/data
+        environment:
+          - POSTGRES_DB=eda_db
+          - POSTGRES_USER=postgres
+          - POSTGRES_PASSWORD=postgres
+        healthcheck:
+          test: ["CMD", "pg_isready", "-U", "postgres"]  
+          interval: 10s
+          retries: 6
+        platform: linux/amd64
+        restart: unless-stopped
+        networks:
+          - eda-network
+
+    pgadmin:
+      image: dpage/pgadmin4:latest
+      container_name: pg-container
+      environment:
+        PGADMIN_DEFAULT_EMAIL: abdo
+        PGADMIN_DEFAULT_PASSWORD: abdo
+      ports:
+        - "8889:80" 
+      restart: unless-stopped  
+      depends_on:
+        - postgres
+      networks:
+        - eda-network
+      volumes:
+        - pg:/var/lib/pgadmin   
+
+    # latest RabbitMQ
+    rabbitmq:
+      image: rabbitmq:3-management
+      container_name: rabbitmq-container
+      ports:
+        - "5672:5672"
+        - "15672:15672"
+      restart: unless-stopped
+      volumes:
+        - rabbitmq-data:/var/lib/rabbitmq
+      networks:
+        - eda-network
+      
+
+  volumes:
+    pgd:
+    pg:
+    rabbitmq-data:
+
+  networks:
+    eda-network:
+      driver: bridge

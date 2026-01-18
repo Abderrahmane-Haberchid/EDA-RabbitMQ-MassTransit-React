@@ -1,0 +1,6 @@
+@MissionService.Api_HostAddress = http://localhost:5153
+
+GET {{MissionService.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

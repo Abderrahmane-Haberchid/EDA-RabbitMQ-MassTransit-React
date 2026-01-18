@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eda.AppHost", "eda.AppHost\eda.AppHost.csproj", "{AD20985E-4382-481F-8AF8-025C0171B015}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MissionService.Api", "MissionService.Api\MissionService.Api.csproj", "{55804432-405B-4835-AEEE-6836D5E1D768}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationService", "NotificationService\NotificationService.csproj", "{A15E66C4-0214-4753-A5B8-BCE1BA3649DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{8C4DA626-D8FA-496C-9A0C-EB97C5447D18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD20985E-4382-481F-8AF8-025C0171B015}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD20985E-4382-481F-8AF8-025C0171B015}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD20985E-4382-481F-8AF8-025C0171B015}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD20985E-4382-481F-8AF8-025C0171B015}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55804432-405B-4835-AEEE-6836D5E1D768}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55804432-405B-4835-AEEE-6836D5E1D768}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55804432-405B-4835-AEEE-6836D5E1D768}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55804432-405B-4835-AEEE-6836D5E1D768}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A15E66C4-0214-4753-A5B8-BCE1BA3649DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A15E66C4-0214-4753-A5B8-BCE1BA3649DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A15E66C4-0214-4753-A5B8-BCE1BA3649DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A15E66C4-0214-4753-A5B8-BCE1BA3649DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C4DA626-D8FA-496C-9A0C-EB97C5447D18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C4DA626-D8FA-496C-9A0C-EB97C5447D18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C4DA626-D8FA-496C-9A0C-EB97C5447D18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C4DA626-D8FA-496C-9A0C-EB97C5447D18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
